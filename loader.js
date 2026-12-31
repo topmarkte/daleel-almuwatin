@@ -11,10 +11,10 @@
   }
 
   if (document.readyState === "complete") {
-    window.setTimeout(hideLoader, 250);
+    window.setTimeout(hideLoader, 1500);
   } else {
     window.addEventListener("load", function () {
-      window.setTimeout(hideLoader, 250);
+      window.setTimeout(hideLoader, 1500);
     }, { once: true });
   }
 
