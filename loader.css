@@ -74,6 +74,38 @@
   letter-spacing: 1px;
   animation: loaderFade 1.8s ease both;
 }
+/* شريط التقدم الذهبي */
+.loader-progress {
+  width: 150px;
+  height: 4px;
+  overflow: hidden;
+  background: #eadfc9;
+  border-radius: 20px;
+  position: relative;
+}
+
+.loader-progress-bar {
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  background: linear-gradient(
+    90deg,
+    #a90f24,
+    #d8b66b,
+    #a90f24
+  );
+  border-radius: 20px;
+  animation: loaderProgress 1.5s ease-in-out infinite;
+}
+
+@keyframes loaderProgress {
+  0% {
+    transform: translateX(-150%);
+  }
+  100% {
+    transform: translateX(380%);
+  }
+}
 
 /* دوران الحلقات */
 @keyframes loaderSpin {
