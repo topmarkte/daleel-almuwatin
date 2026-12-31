@@ -352,10 +352,15 @@ footer {
   .actions { flex-direction: column; }
 }
 </style>
+  <link rel="stylesheet" href="./loader.css">
 </head>
 
 <body>
-
+<div id="siteLoader" role="status" aria-live="polite" aria-label="جاري تحميل الصفحة">
+  <div class="loader-ring" aria-hidden="true"></div>
+  <div class="loader-brand">دليل المواطن المغربي</div>
+  <div class="loader-caption">يرجى الانتظار...</div>
+</div>
 <header>
   <div class="header-inner">
     <div class="site-name" data-i18n="siteName">دليل المواطن المغربي</div>
@@ -637,7 +642,7 @@ window.addEventListener("storage", function(event) {
   }
 });
 </script>
-
+<script src="./loader.js"></script>
 </body>
   </html>
   
