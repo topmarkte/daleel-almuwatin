@@ -653,7 +653,112 @@
     }
 
     .portal-link svg { color: #b18b3e; }
+/* قسم الأسئلة الشائعة */
+.faq-section {
+  margin-top: 24px;
+}
 
+.faq-list {
+  display: grid;
+  gap: 11px;
+}
+
+.faq-item {
+  overflow: hidden;
+  border: 1px solid #e5d5b5;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #fff 0%, #fffaf3 100%);
+  box-shadow: 0 4px 13px #4d161008;
+  transition: border-color .3s ease, box-shadow .3s ease,
+              transform .3s ease;
+}
+
+.faq-item:hover {
+  border-color: #c6a45e;
+  box-shadow: 0 7px 18px #65081712;
+  transform: translateY(-2px);
+}
+
+.faq-question {
+  width: 100%;
+  min-height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 15px 17px;
+  border: 0;
+  color: var(--red-dark);
+  background: transparent;
+  text-align: start;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.faq-question:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -4px;
+  border-radius: 12px;
+}
+
+.faq-arrow {
+  width: 31px;
+  height: 31px;
+  flex: 0 0 31px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #d8b66b;
+  border-radius: 50%;
+  color: #f2d58e;
+  background: linear-gradient(145deg, var(--red), var(--red-deep));
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.faq-arrow svg {
+  width: 15px;
+  height: 15px;
+  transition: transform .35s ease;
+}
+
+.faq-item.is-open .faq-arrow {
+  transform: rotate(180deg);
+  box-shadow: 0 3px 9px #65081725;
+}
+
+.faq-answer {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows .35s ease, opacity .3s ease;
+}
+
+.faq-answer-inner {
+  overflow: hidden;
+}
+
+.faq-answer p {
+  margin: 0;
+  padding: 0 17px 17px;
+  color: #625757;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.faq-item.is-open .faq-answer {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-item,
+  .faq-arrow,
+  .faq-arrow svg,
+  .faq-answer {
+    transition: none;
+  }
+}
     .action-panel {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -820,7 +925,18 @@
       <p class="section-description" id="portalsDescription">روابط مباشرة لبعض الخدمات والمنصات الإلكترونية.</p>
       <div class="portals-grid" id="portalsGrid"></div>
     </section>
+<section class="section faq-section" aria-labelledby="faqHeading">
+  <h2 class="section-heading">
+    <span class="heading-icon" aria-hidden="true">✦</span>
+    <span id="faqHeading">الأسئلة الشائعة</span>
+  </h2>
 
+  <p class="section-description" id="faqDescription">
+    إجابات عن أكثر الأسئلة التي قد تهمك حول الدليل.
+  </p>
+
+  <div class="faq-list" id="faqList"></div>
+</section>
     <section class="action-panel" aria-label="إجراءات الموقع">
       <button class="action-btn" id="shareButton" type="button">
         <span aria-hidden="true" id="shareIcon"></span>
@@ -1159,6 +1275,160 @@ statForms: "Administrative forms",
     ];
 
     const $ = (id) => document.getElementById(id);
+    const faqTranslations = {
+  ar: {
+    heading: "الأسئلة الشائعة",
+    description: "إجابات عن أكثر الأسئلة التي قد تهمك حول الدليل.",
+    questions: [
+      {
+        q: "ما هو دليل المواطن المغربي؟",
+        a: "هو موقع إرشادي مستقل يجمع معلومات وروابط وخدمات مفيدة لتسهيل وصول المواطن المغربي إلى المعلومات والخدمات التي يحتاج إليها."
+      },
+      {
+        q: "هل استخدام الموقع مجاني؟",
+        a: "نعم، تصفح الموقع والاستفادة من محتوياته متاحان مجاناً."
+      },
+      {
+        q: "هل الموقع تابع لجهة حكومية؟",
+        a: "لا، دليل المواطن المغربي موقع مستقل، وليس بوابة حكومية رسمية أو تابعاً لأي جهة حكومية."
+      },
+      {
+        q: "كيف يمكنني الوصول إلى الوثائق والنماذج الإدارية؟",
+        a: "يمكنك الدخول إلى قسم الوثائق الإدارية من خلال الصفحة الرئيسية، ثم اختيار القسم المناسب للاطلاع على النماذج المتاحة وتحميلها."
+      },
+      {
+        q: "هل يمكنني الإبلاغ عن معلومة غير صحيحة؟",
+        a: "نعم، يمكنك التواصل معنا عبر البريد الإلكتروني الموجود في صفحة اتصل بنا، مع توضيح المعلومة التي ترغب في تصحيحها."
+      },
+      {
+        q: "هل المعلومات الموجودة في الموقع رسمية؟",
+        a: "الموقع دليل إرشادي مستقل، لذلك ننصح بالتحقق من المعلومات والإجراءات المهمة لدى الجهات الرسمية المختصة."
+      }
+    ]
+  },
+
+  fr: {
+    heading: "Questions fréquentes",
+    description: "Des réponses aux questions les plus fréquentes concernant le guide.",
+    questions: [
+      {
+        q: "Qu'est-ce que le Guide du citoyen marocain ?",
+        a: "C'est un site d'information indépendant qui rassemble des informations, des liens et des services utiles pour faciliter l'accès des citoyens marocains aux informations dont ils ont besoin."
+      },
+      {
+        q: "L'utilisation du site est-elle gratuite ?",
+        a: "Oui, la consultation du site et l'accès à son contenu sont entièrement gratuits."
+      },
+      {
+        q: "Le site dépend-il d'un organisme gouvernemental ?",
+        a: "Non, le Guide du citoyen marocain est un site indépendant. Il ne constitue pas un portail gouvernemental officiel et ne dépend d'aucune administration."
+      },
+      {
+        q: "Comment accéder aux documents et formulaires administratifs ?",
+        a: "Vous pouvez accéder à la rubrique des documents administratifs depuis la page d'accueil, puis choisir la catégorie souhaitée pour consulter et télécharger les formulaires disponibles."
+      },
+      {
+        q: "Puis-je signaler une information incorrecte ?",
+        a: "Oui, vous pouvez nous contacter à l'adresse e-mail indiquée dans la page Contact, en précisant l'information à corriger."
+      },
+      {
+        q: "Les informations du site sont-elles officielles ?",
+        a: "Ce site est un guide informatif indépendant. Nous vous recommandons donc de vérifier les informations et démarches importantes auprès des organismes officiels compétents."
+      }
+    ]
+  },
+
+  en: {
+    heading: "Frequently Asked Questions",
+    description: "Answers to common questions about the guide.",
+    questions: [
+      {
+        q: "What is the Moroccan Citizen Guide?",
+        a: "It is an independent informational website that brings together useful information, links and services to help Moroccan citizens find the information they need."
+      },
+      {
+        q: "Is the website free to use?",
+        a: "Yes. Browsing the website and accessing its content are completely free."
+      },
+      {
+        q: "Is the website affiliated with a government authority?",
+        a: "No. The Moroccan Citizen Guide is an independent website. It is not an official government portal and is not affiliated with any government authority."
+      },
+      {
+        q: "How can I access administrative documents and forms?",
+        a: "Go to the Administrative Documents section from the homepage, then choose the relevant category to view and download the available forms."
+      },
+      {
+        q: "Can I report incorrect information?",
+        a: "Yes. You can contact us using the email address provided on the Contact page and specify the information that needs correction."
+      },
+      {
+        q: "Is the information on this website official?",
+        a: "This website is an independent informational guide. We recommend verifying important information and procedures with the relevant official authorities."
+      }
+    ]
+  }
+};
+
+function renderFaq() {
+  const data = faqTranslations[currentLanguage];
+  const list = $("faqList");
+
+  $("faqHeading").textContent = data.heading;
+  $("faqDescription").textContent = data.description;
+  list.replaceChildren();
+
+  data.questions.forEach((item, index) => {
+    const article = document.createElement("article");
+    article.className = "faq-item";
+
+    const question = document.createElement("button");
+    question.className = "faq-question";
+    question.type = "button";
+    question.setAttribute("aria-expanded", "false");
+    question.setAttribute("aria-controls", `faq-answer-${index}`);
+    question.setAttribute("aria-label", item.q);
+
+    const questionText = document.createElement("span");
+    questionText.textContent = item.q;
+
+    const arrow = document.createElement("span");
+    arrow.className = "faq-arrow";
+    arrow.setAttribute("aria-hidden", "true");
+    arrow.innerHTML = `
+      <svg viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="m6 9 6 6 6-6"></path>
+      </svg>
+    `;
+
+    question.append(questionText, arrow);
+
+    const answer = document.createElement("div");
+    answer.className = "faq-answer";
+    answer.id = `faq-answer-${index}`;
+    answer.setAttribute("aria-hidden", "true");
+
+    const answerInner = document.createElement("div");
+    answerInner.className = "faq-answer-inner";
+
+    const paragraph = document.createElement("p");
+    paragraph.textContent = item.a;
+
+    answerInner.appendChild(paragraph);
+    answer.appendChild(answerInner);
+
+    question.addEventListener("click", () => {
+      const isOpen = article.classList.toggle("is-open");
+      question.setAttribute("aria-expanded", String(isOpen));
+      answer.setAttribute("aria-hidden", String(!isOpen));
+    });
+
+    article.append(question, answer);
+    list.appendChild(article);
+  });
+      }
     let currentLanguage = "ar";
     let deferredInstallPrompt = null;
     let menuPreviouslyFocusedElement = null;
