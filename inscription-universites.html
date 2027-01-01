@@ -1,0 +1,815 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#a90f24">
+  <meta name="description" content="دليل شامل حول كيفية التسجيل في الجامعات المغربية، الشروط والوثائق ومراحل التسجيل للطلبة الجدد.">
+  <title>كيفية التسجيل في الجامعات المغربية | دليل المواطن المغربي</title>
+
+  <style>
+    :root {
+      --red: #a90f24;
+      --dark-red: #760817;
+      --deep-red: #45050f;
+      --gold: #d8b66b;
+      --cream: #fffaf3;
+      --white: #fff;
+      --text: #332b2b;
+      --muted: #756969;
+      --border: #eadbd8;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Tahoma, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.9;
+    }
+
+    a { color: inherit; }
+
+    header {
+      background: linear-gradient(120deg, var(--deep-red), var(--red));
+      color: white;
+      padding: 16px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .brand {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      flex-wrap: wrap;
+    }
+
+    .home-link, select {
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+    }
+
+    .home-link {
+      color: white;
+      text-decoration: none;
+      border: 1px solid #ffffff99;
+    }
+
+    select {
+      background: white;
+      color: var(--dark-red);
+      border: 1px solid var(--gold);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 42px 18px 35px;
+      background: linear-gradient(145deg, #fffaf3, #f5e9dc);
+      border-bottom: 1px solid #ead9c7;
+    }
+
+    .hero h1 {
+      color: var(--dark-red);
+      font-size: clamp(25px, 5vw, 36px);
+      line-height: 1.5;
+      margin: 0 0 12px;
+    }
+
+    .hero p {
+      max-width: 760px;
+      margin: auto;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .article-meta {
+      margin-top: 17px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    main {
+      width: min(900px, 92%);
+      margin: 30px auto 55px;
+    }
+
+    .article-actions {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 25px;
+    }
+
+    .action-btn {
+      border: 0;
+      border-radius: 10px;
+      padding: 11px 19px;
+      font-weight: bold;
+      font-size: 14px;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .download-btn {
+      background: var(--red);
+      color: white;
+      box-shadow: 0 4px 12px #76081722;
+    }
+
+    .download-btn:hover {
+      background: var(--dark-red);
+      transform: translateY(-2px);
+    }
+
+    .article-content {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: clamp(18px, 4vw, 35px);
+      box-shadow: 0 7px 25px #45050f09;
+    }
+
+    .article-content h2 {
+      color: var(--dark-red);
+      font-size: 21px;
+      margin: 30px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #ead9c7;
+    }
+
+    .article-content h2:first-child {
+      margin-top: 0;
+    }
+
+    .article-content h3 {
+      color: var(--red);
+      font-size: 17px;
+      margin: 20px 0 8px;
+    }
+
+    .article-content p {
+      margin: 10px 0;
+    }
+
+    .article-content ul,
+    .article-content ol {
+      padding-inline-start: 25px;
+    }
+
+    .article-content li {
+      margin: 7px 0;
+    }
+
+    .info-box {
+      background: #fff6e8;
+      border-inline-start: 4px solid var(--gold);
+      border-radius: 9px;
+      padding: 14px 17px;
+      margin: 20px 0;
+      color: #66513b;
+      font-size: 14px;
+    }
+
+    .warning-box {
+      background: #fff0ef;
+      border-inline-start: 4px solid var(--red);
+      border-radius: 9px;
+      padding: 14px 17px;
+      margin: 20px 0;
+      color: #6b2525;
+      font-size: 14px;
+    }
+
+    .source-list a {
+      color: var(--red);
+      font-weight: bold;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+
+    .article-end {
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px 15px;
+      background: var(--deep-red);
+      color: white;
+      font-size: 13px;
+      border-top: 3px solid var(--gold);
+    }
+
+    .language-content { display: none; }
+    .language-content.active { display: block; }
+
+    @media (max-width: 550px) {
+      header { justify-content: center; }
+      .brand { width: 100%; text-align: center; }
+      .header-actions { justify-content: center; }
+      .hero { padding: 32px 15px; }
+      .article-content { padding: 19px 16px; }
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 17mm;
+      }
+
+      body {
+        background: white !important;
+        color: #222;
+        font-size: 12pt;
+      }
+
+      header, .article-actions, footer,
+      .language-switch, .home-link {
+        display: none !important;
+      }
+
+      .hero {
+        background: white !important;
+        border: 0;
+        padding: 0 0 20px;
+      }
+
+      .hero h1 { color: #45050f !important; }
+
+      main {
+        width: 100%;
+        margin: 0;
+      }
+
+      .article-content {
+        border: 0;
+        box-shadow: none;
+        padding: 0;
+      }
+
+      .language-content { display: none !important; }
+      .language-content.active { display: block !important; }
+
+      .article-content h2,
+      .article-content h3 {
+        break-after: avoid;
+      }
+
+      .article-content p,
+      .article-content li {
+        orphans: 3;
+        widows: 3;
+      }
+
+      a {
+        color: #222 !important;
+        text-decoration: none;
+      }
+
+      .info-box, .warning-box {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand" id="brand">دليل المواطن المغربي</div>
+
+  <div class="header-actions">
+    <a href="./index.html" class="home-link" id="homeLink">العودة للرئيسية</a>
+
+    <select id="language" class="language-switch" aria-label="اختر اللغة">
+      <option value="ar">العربية</option>
+      <option value="fr">Français</option>
+      <option value="en">English</option>
+    </select>
+  </div>
+</header>
+
+<section class="hero">
+  <h1 id="pageHeading">كيفية التسجيل في الجامعات المغربية</h1>
+  <p id="pageDescription">
+    دليلك للتعرف على شروط التسجيل الجامعي ومراحله والوثائق المطلوبة للالتحاق بالتعليم العالي في المغرب.
+  </p>
+  <div class="article-meta" id="articleMeta">
+    دليل المواطن المغربي — مقال إرشادي للطلبة الجدد
+  </div>
+</section>
+
+<main>
+
+  <div class="article-actions">
+    <button class="action-btn download-btn" id="downloadButton" type="button">
+      ↓ تحميل المقال بصيغة PDF
+    </button>
+  </div>
+
+  <div class="article-content">
+
+    <!-- العربية -->
+    <article class="language-content active" data-lang="ar">
+
+      <h2>مقدمة</h2>
+      <p>
+        يُعد التسجيل في الجامعات المغربية خطوة أساسية أمام الحاصلين على شهادة البكالوريا الراغبين في متابعة دراستهم الجامعية. وتختلف إجراءات التسجيل حسب نوع المؤسسة الجامعية والتخصص المختار، لذلك من المهم معرفة المراحل الأساسية والاستعداد للوثائق المطلوبة قبل انطلاق الموسم الجامعي.
+      </p>
+
+      <h2>1. التعرف على أنواع المؤسسات الجامعية</h2>
+
+      <h3>أولاً: مؤسسات ذات الاستقطاب المفتوح</h3>
+      <p>
+        تستقبل هذه المؤسسات حاملي شهادة البكالوريا وفق شروط الولوج والتوزيع الجغرافي ونوع الشهادة والطاقة الاستيعابية. ومن أمثلتها:
+      </p>
+      <ul>
+        <li>كليات العلوم القانونية والاقتصادية والاجتماعية.</li>
+        <li>كليات الآداب والعلوم الإنسانية.</li>
+        <li>كليات العلوم.</li>
+        <li>بعض المؤسسات التي تقدم تكوينات في سلك الإجازة.</li>
+      </ul>
+
+      <h3>ثانياً: مؤسسات ذات الاستقطاب المحدود</h3>
+      <p>
+        تعتمد هذه المؤسسات شروطاً خاصة للقبول، مثل الانتقاء الأولي أو اجتياز مباراة أو اختبار. ومن أمثلتها:
+      </p>
+      <ul>
+        <li>كليات الطب والصيدلة وطب الأسنان.</li>
+        <li>المدارس الوطنية للتجارة والتسيير ENCG.</li>
+        <li>المدارس الوطنية للعلوم التطبيقية ENSA.</li>
+        <li>المدارس العليا للتكنولوجيا EST.</li>
+        <li>مؤسسات ومدارس عليا أخرى حسب التخصص.</li>
+      </ul>
+
+      <div class="info-box">
+        تختلف شروط الولوج والمواعيد من مؤسسة إلى أخرى، لذلك يجب دائماً الرجوع إلى الإعلان الرسمي الخاص بكل مؤسسة.
+      </div>
+
+      <h2>2. مراحل التسجيل في الجامعة</h2>
+
+      <h3>بالنسبة للمؤسسات ذات الاستقطاب المفتوح</h3>
+      <ol>
+        <li><strong>اختيار الجامعة:</strong> تحديد الجامعة والكلية المناسبة حسب مكان الإقامة ونوع البكالوريا والتخصص المرغوب فيه.</li>
+        <li><strong>التسجيل القبلي الإلكتروني:</strong> الدخول إلى منصة الجامعة وإدخال المعلومات الشخصية والدراسية المطلوبة.</li>
+        <li><strong>اختيار المسلك:</strong> تحديد الشعبة أو التخصص وفق الاختيارات المتاحة.</li>
+        <li><strong>تحميل وصل التسجيل:</strong> الاحتفاظ بوصل التسجيل القبلي وطباعته عند الحاجة.</li>
+        <li><strong>إيداع الملف الإداري:</strong> تقديم الوثائق المطلوبة خلال الفترة المحددة من طرف المؤسسة.</li>
+        <li><strong>تأكيد التسجيل النهائي:</strong> استكمال الإجراءات الإدارية والحصول على ما يثبت التسجيل.</li>
+      </ol>
+
+      <h3>بالنسبة للمؤسسات ذات الاستقطاب المحدود</h3>
+      <p>
+        يجب متابعة إعلانات الترشيح الخاصة بالمؤسسة أو المنصة الوطنية المعتمدة، ثم تقديم طلب الترشيح واحترام شروط الانتقاء والمباريات. وبعد الإعلان عن النتائج، يتعين على المقبولين استكمال إجراءات التسجيل النهائي داخل الآجال المحددة.
+      </p>
+
+      <h2>3. الوثائق المطلوبة للتسجيل</h2>
+      <p>
+        تختلف الوثائق حسب الجامعة والكلية، لكن غالباً ما يُطلب من الطالب إعداد الوثائق التالية:
+      </p>
+      <ul>
+        <li>شهادة البكالوريا الأصلية.</li>
+        <li>نسخ من شهادة البكالوريا.</li>
+        <li>نسخة من البطاقة الوطنية للتعريف.</li>
+        <li>بيان نقط البكالوريا.</li>
+        <li>صور شخصية حديثة.</li>
+        <li>نسخة من عقد الازدياد عند طلبها.</li>
+        <li>وصل التسجيل القبلي الإلكتروني.</li>
+        <li>شهادة السكنى عند الاقتضاء.</li>
+      </ul>
+
+      <div class="warning-box">
+        هذه لائحة استرشادية وليست لائحة موحدة لجميع الجامعات. يجب الاطلاع على الإعلان الرسمي للمؤسسة لمعرفة الوثائق المطلوبة بدقة.
+      </div>
+
+      <h2>4. متى يبدأ التسجيل في الجامعات المغربية؟</h2>
+      <p>
+        تحدد كل جامعة مواعيد التسجيل القبلي والتسجيل الإداري وفق الجدول الزمني الخاص بها. وترتبط عمليات التسجيل عادة بالموسم الجامعي الجديد، وتُنشر الإعلانات خلال الفترة التي تسبق انطلاق الدراسة.
+      </p>
+      <p>
+        لا ينبغي الاعتماد على مواعيد السنوات السابقة باعتبارها مواعيد ثابتة؛ بل يجب متابعة المواقع الرسمية للجامعات والمنصات المعنية لمعرفة تاريخ بداية التسجيل وآخر أجل لإيداع الملفات.
+      </p>
+
+      <h2>5. منصات ومواقع مفيدة للطلبة</h2>
+      <p>يمكن الاستفادة من المواقع الرسمية التالية للحصول على المعلومات والإعلانات:</p>
+      <ul class="source-list">
+        <li><a href="https://www.enssup.gov.ma/" target="_blank" rel="noopener">وزارة التعليم العالي والبحث العلمي والابتكار</a></li>
+        <li><a href="https://www.cursussup.gov.ma/" target="_blank" rel="noopener">منصة Cursussup للترشيح</a></li>
+        <li><a href="https://www.um5.ac.ma/" target="_blank" rel="noopener">جامعة محمد الخامس</a></li>
+        <li><a href="https://www.uca.ma/" target="_blank" rel="noopener">جامعة القاضي عياض</a></li>
+        <li><a href="https://www.uit.ac.ma/" target="_blank" rel="noopener">جامعة ابن طفيل</a></li>
+        <li><a href="https://www.uiz.ac.ma/" target="_blank" rel="noopener">جامعة ابن زهر</a></li>
+      </ul>
+
+      <h2>6. نصائح مهمة للطلبة الجدد</h2>
+      <ul>
+        <li>لا تنتظر الأيام الأخيرة للتسجيل.</li>
+        <li>تأكد من صحة المعلومات التي تدخلها في المنصة.</li>
+        <li>تحقق من شروط الولوج والتوزيع الجغرافي قبل اختيار الكلية.</li>
+        <li>احتفظ بنسخ إلكترونية وورقية من وثائقك.</li>
+        <li>تابع الموقع الرسمي للجامعة باستمرار.</li>
+        <li>لا تعتمد على إعلانات غير رسمية دون التحقق من مصدرها.</li>
+      </ul>
+
+      <h2>7. أسئلة شائعة</h2>
+
+      <h3>هل يمكن التسجيل في الجامعة دون شهادة البكالوريا؟</h3>
+      <p>
+        يتطلب التسجيل في سلك الإجازة عادة الحصول على شهادة البكالوريا أو شهادة معادلة وفق الشروط المعمول بها.
+      </p>
+
+      <h3>هل التسجيل القبلي يعني أنني أصبحت طالباً؟</h3>
+      <p>
+        لا، التسجيل القبلي مرحلة أولية، ويجب استكمال إجراءات التسجيل الإداري النهائي وفق تعليمات المؤسسة.
+      </p>
+
+      <h3>هل توجد منصة واحدة للتسجيل في جميع الجامعات؟</h3>
+      <p>
+        لا تعتمد جميع الجامعات منصة موحدة للمؤسسات ذات الاستقطاب المفتوح؛ فكل جامعة تحدد منصتها وإجراءاتها. أما مؤسسات الاستقطاب المحدود فقد تعتمد منصات وطنية أو مساطر خاصة.
+      </p>
+
+      <h3>هل يمكن تغيير الجامعة بعد التسجيل؟</h3>
+      <p>
+        قد يكون الانتقال ممكناً وفق ضوابط التحويل المعتمدة لدى الجامعات، ولا يتم تلقائياً؛ لذلك ينبغي التواصل مع المؤسستين المعنيتين.
+      </p>
+
+      <h2>خاتمة</h2>
+      <p>
+        يتطلب التسجيل في الجامعات المغربية الاطلاع المسبق على شروط الولوج والمواعيد والوثائق المطلوبة. ويُنصح الطلبة بالاعتماد على المواقع الرسمية للجامعات ووزارة التعليم العالي لتجنب الأخطاء وضمان استكمال إجراءات التسجيل داخل الآجال المحددة.
+      </p>
+
+      <div class="article-end">
+        دليل المواطن المغربي — دليل إرشادي مستقل وليس موقعاً حكومياً رسمياً.
+        <br>
+        المعلومات عامة، ويجب التأكد من الإجراءات والمواعيد من المؤسسة المعنية.
+      </div>
+    </article>
+
+    <!-- الفرنسية -->
+    <article class="language-content" data-lang="fr">
+
+      <h2>Introduction</h2>
+      <p>
+        L'inscription dans les universités marocaines constitue une étape importante pour les titulaires du baccalauréat souhaitant poursuivre leurs études supérieures. Les procédures varient selon le type d'établissement et la filière choisie. Il est donc essentiel de connaître les principales étapes et de préparer les documents nécessaires.
+      </p>
+
+      <h2>1. Les types d'établissements universitaires</h2>
+
+      <h3>Les établissements à accès ouvert</h3>
+      <p>
+        Ces établissements accueillent les titulaires du baccalauréat selon les conditions d'accès, la répartition géographique, le type de diplôme et la capacité d'accueil. On peut citer notamment :
+      </p>
+      <ul>
+        <li>Les facultés des sciences juridiques, économiques et sociales.</li>
+        <li>Les facultés des lettres et des sciences humaines.</li>
+        <li>Les facultés des sciences.</li>
+        <li>Certains établissements proposant des formations en licence.</li>
+      </ul>
+
+      <h3>Les établissements à accès régulé</h3>
+      <p>
+        Ces établissements appliquent des conditions particulières, telles qu'une présélection, un concours ou un examen :
+      </p>
+      <ul>
+        <li>Les facultés de médecine, de pharmacie et de médecine dentaire.</li>
+        <li>Les Écoles Nationales de Commerce et de Gestion (ENCG).</li>
+        <li>Les Écoles Nationales des Sciences Appliquées (ENSA).</li>
+        <li>Les Écoles Supérieures de Technologie (EST).</li>
+        <li>D'autres écoles et établissements spécialisés.</li>
+      </ul>
+
+      <div class="info-box">
+        Les conditions d'accès et les dates varient selon les établissements. Consultez toujours les annonces officielles.
+      </div>
+
+      <h2>2. Les étapes d'inscription</h2>
+
+      <h3>Pour les établissements à accès ouvert</h3>
+      <ol>
+        <li><strong>Choisir l'université :</strong> sélectionner l'université et la faculté selon le lieu de résidence, le baccalauréat et la filière souhaitée.</li>
+        <li><strong>Préinscription en ligne :</strong> accéder à la plateforme de l'université et remplir les informations demandées.</li>
+        <li><strong>Choisir la filière :</strong> sélectionner le parcours proposé.</li>
+        <li><strong>Télécharger le reçu :</strong> conserver le reçu de préinscription.</li>
+        <li><strong>Déposer le dossier :</strong> fournir les documents demandés dans les délais fixés.</li>
+        <li><strong>Confirmer l'inscription :</strong> finaliser les formalités administratives.</li>
+      </ol>
+
+      <h3>Pour les établissements à accès régulé</h3>
+      <p>
+        Le candidat doit suivre les annonces de candidature, respecter les conditions de sélection et participer aux concours lorsque cela est exigé. Après l'admission, il doit finaliser son inscription dans les délais indiqués.
+      </p>
+
+      <h2>3. Les documents nécessaires</h2>
+      <p>Selon l'établissement, les documents généralement demandés peuvent comprendre :</p>
+      <ul>
+        <li>L'original du baccalauréat.</li>
+        <li>Des copies du diplôme du baccalauréat.</li>
+        <li>Une copie de la carte nationale d'identité.</li>
+        <li>Le relevé de notes du baccalauréat.</li>
+        <li>Des photos d'identité récentes.</li>
+        <li>Une copie de l'acte de naissance, si demandée.</li>
+        <li>Le reçu de préinscription.</li>
+        <li>Un certificat de résidence, le cas échéant.</li>
+      </ul>
+
+      <div class="warning-box">
+        Cette liste est indicative et ne constitue pas une liste officielle unique. Vérifiez les documents exigés par votre établissement.
+      </div>
+
+      <h2>4. Quand commencent les inscriptions ?</h2>
+      <p>
+        Chaque université fixe son propre calendrier de préinscription et d'inscription administrative. Les annonces sont généralement publiées avant le début de la nouvelle année universitaire.
+      </p>
+      <p>
+        Les dates des années précédentes ne doivent pas être considérées comme fixes. Consultez les sites officiels pour connaître les délais actualisés.
+      </p>
+
+      <h2>5. Sites utiles pour les étudiants</h2>
+      <ul class="source-list">
+        <li><a href="https://www.enssup.gov.ma/" target="_blank" rel="noopener">Ministère de l'Enseignement supérieur</a></li>
+        <li><a href="https://www.cursussup.gov.ma/" target="_blank" rel="noopener">Plateforme Cursussup</a></li>
+        <li><a href="https://www.um5.ac.ma/" target="_blank" rel="noopener">Université Mohammed V</a></li>
+        <li><a href="https://www.uca.ma/" target="_blank" rel="noopener">Université Cadi Ayyad</a></li>
+        <li><a href="https://www.uit.ac.ma/" target="_blank" rel="noopener">Université Ibn Tofail</a></li>
+        <li><a href="https://www.uiz.ac.ma/" target="_blank" rel="noopener">Université Ibn Zohr</a></li>
+      </ul>
+
+      <h2>6. Conseils aux nouveaux étudiants</h2>
+      <ul>
+        <li>Ne tardez pas jusqu'aux derniers jours pour vous inscrire.</li>
+        <li>Vérifiez l'exactitude des informations saisies.</li>
+        <li>Consultez les conditions d'accès avant de choisir une faculté.</li>
+        <li>Conservez des copies numériques et papier de vos documents.</li>
+        <li>Suivez régulièrement le site officiel de votre université.</li>
+        <li>Vérifiez les annonces avant de vous y fier.</li>
+      </ul>
+
+      <h2>7. Questions fréquentes</h2>
+
+      <h3>Peut-on s'inscrire à l'université sans baccalauréat ?</h3>
+      <p>
+        L'accès au cycle de licence exige généralement le baccalauréat ou un diplôme reconnu équivalent, selon les conditions applicables.
+      </p>
+
+      <h3>La préinscription signifie-t-elle que je suis définitivement inscrit ?</h3>
+      <p>
+        Non. La préinscription est une étape initiale. Les formalités administratives finales doivent être accomplies selon les instructions de l'établissement.
+      </p>
+
+      <h3>Existe-t-il une plateforme unique pour toutes les universités ?</h3>
+      <p>
+        Non. Les universités disposent de leurs propres procédures pour plusieurs établissements à accès ouvert. Certains établissements à accès régulé utilisent des plateformes nationales ou des procédures spécifiques.
+      </p>
+
+      <h3>Peut-on changer d'université après l'inscription ?</h3>
+      <p>
+        Un transfert peut être possible selon les règles de l'université. Il n'est pas automatique et nécessite de contacter les établissements concernés.
+      </p>
+
+      <h2>Conclusion</h2>
+      <p>
+        L'inscription dans les universités marocaines nécessite de bien connaître les conditions d'accès, les délais et les documents requis. Les étudiants sont invités à consulter les sites officiels afin de compléter leurs démarches dans les délais.
+      </p>
+
+      <div class="article-end">
+        Guide du citoyen marocain — Guide indépendant et non officiel.
+        <br>
+        Les informations sont générales. Vérifiez toujours les procédures auprès de l'établissement concerné.
+      </div>
+    </article>
+
+    <!-- الإنجليزية -->
+    <article class="language-content" data-lang="en">
+
+      <h2>Introduction</h2>
+      <p>
+        Enrolling in a Moroccan university is an important step for students who have obtained their baccalaureate and wish to continue higher education. Registration procedures vary depending on the institution and the chosen programme. This guide explains the main steps and commonly required documents.
+      </p>
+
+      <h2>1. Types of higher education institutions</h2>
+
+      <h3>Open-access institutions</h3>
+      <p>
+        These institutions admit baccalaureate holders according to admission conditions, geographical allocation, diploma type and available capacity. Examples include:
+      </p>
+      <ul>
+        <li>Faculties of Law, Economics and Social Sciences.</li>
+        <li>Faculties of Arts and Humanities.</li>
+        <li>Faculties of Sciences.</li>
+        <li>Some institutions offering bachelor's degree programmes.</li>
+      </ul>
+
+      <h3>Selective-admission institutions</h3>
+      <p>
+        These institutions apply specific admission procedures, such as pre-selection, competitive examinations or entrance tests. Examples include:
+      </p>
+      <ul>
+        <li>Faculties of Medicine, Pharmacy and Dentistry.</li>
+        <li>National Schools of Business and Management (ENCG).</li>
+        <li>National Schools of Applied Sciences (ENSA).</li>
+        <li>Higher Schools of Technology (EST).</li>
+        <li>Other specialised higher education institutions.</li>
+      </ul>
+
+      <div class="info-box">
+        Admission requirements and deadlines differ between institutions. Always consult the official announcement.
+      </div>
+
+      <h2>2. University registration steps</h2>
+
+      <h3>For open-access institutions</h3>
+      <ol>
+        <li><strong>Choose a university:</strong> select an appropriate university and faculty based on your residence, baccalaureate and preferred programme.</li>
+        <li><strong>Online pre-registration:</strong> access the university platform and enter the requested personal and academic information.</li>
+        <li><strong>Select a programme:</strong> choose an available field of study.</li>
+        <li><strong>Download the receipt:</strong> keep a copy of your pre-registration confirmation.</li>
+        <li><strong>Submit your documents:</strong> provide the required documents within the announced deadline.</li>
+        <li><strong>Complete final registration:</strong> finish the administrative procedures and obtain confirmation of registration.</li>
+      </ol>
+
+      <h3>For selective-admission institutions</h3>
+      <p>
+        Applicants should follow the institution's admission announcements, submit their applications and comply with selection or examination requirements. Successful candidates must then complete final registration within the specified period.
+      </p>
+
+      <h2>3. Required documents</h2>
+      <p>Depending on the institution, students may be asked to provide:</p>
+      <ul>
+        <li>The original baccalaureate certificate.</li>
+        <li>Copies of the baccalaureate certificate.</li>
+        <li>A copy of the national identity card.</li>
+        <li>The baccalaureate grade transcript.</li>
+        <li>Recent passport-size photographs.</li>
+        <li>A birth certificate, if requested.</li>
+        <li>The online pre-registration receipt.</li>
+        <li>A residence certificate, where applicable.</li>
+      </ul>
+
+      <div class="warning-box">
+        This is an indicative list, not a universal official checklist. Check the exact requirements of your institution.
+      </div>
+
+      <h2>4. When does university registration begin?</h2>
+      <p>
+        Each university sets its own pre-registration and administrative registration calendar. Announcements are generally published before the start of the new academic year.
+      </p>
+      <p>
+        Previous years' dates should not be treated as fixed. Check official university websites for current deadlines.
+      </p>
+
+      <h2>5. Useful websites for students</h2>
+      <ul class="source-list">
+        <li><a href="https://www.enssup.gov.ma/" target="_blank" rel="noopener">Ministry of Higher Education</a></li>
+        <li><a href="https://www.cursussup.gov.ma/" target="_blank" rel="noopener">Cursussup application platform</a></li>
+        <li><a href="https://www.um5.ac.ma/" target="_blank" rel="noopener">Mohammed V University</a></li>
+        <li><a href="https://www.uca.ma/" target="_blank" rel="noopener">Cadi Ayyad University</a></li>
+        <li><a href="https://www.uit.ac.ma/" target="_blank" rel="noopener">Ibn Tofail University</a></li>
+        <li><a href="https://www.uiz.ac.ma/" target="_blank" rel="noopener">Ibn Zohr University</a></li>
+      </ul>
+
+      <h2>6. Tips for new students</h2>
+      <ul>
+        <li>Do not wait until the last days to register.</li>
+        <li>Check that all submitted information is accurate.</li>
+        <li>Review admission requirements before choosing a faculty.</li>
+        <li>Keep digital and paper copies of your documents.</li>
+        <li>Regularly follow your university's official website.</li>
+        <li>Verify announcements through official sources.</li>
+      </ul>
+
+      <h2>7. Frequently asked questions</h2>
+
+      <h3>Can I enrol at a university without a baccalaureate?</h3>
+      <p>
+        Admission to a bachelor's degree programme generally requires a baccalaureate or a recognised equivalent qualification, subject to applicable conditions.
+      </p>
+
+      <h3>Does pre-registration mean I am fully enrolled?</h3>
+      <p>
+        No. Pre-registration is an initial step. You must complete the final administrative procedures according to your institution's instructions.
+      </p>
+
+      <h3>Is there one platform for all Moroccan universities?</h3>
+      <p>
+        No. Many open-access institutions use their university's own procedures and platforms. Selective institutions may use national platforms or specific application procedures.
+      </p>
+
+      <h3>Can I transfer to another university?</h3>
+      <p>
+        A transfer may be possible under university regulations. It is not automatic, and you should contact the institutions concerned.
+      </p>
+
+      <h2>Conclusion</h2>
+      <p>
+        Registering at a Moroccan university requires checking admission requirements, deadlines and necessary documents in advance. Students should rely on official university websites and relevant authorities to complete the process correctly and on time.
+      </p>
+
+      <div class="article-end">
+        Moroccan Citizen Guide — An independent, non-official information guide.
+        <br>
+        This information is general. Always confirm procedures with the relevant institution.
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer id="footerText">
+  دليل المواطن المغربي — دليل إرشادي مستقل وليس موقعاً حكومياً رسمياً.
+</footer>
+
+<script>
+  const languageSelect = document.getElementById("language");
+  const articles = document.querySelectorAll(".language-content");
+
+  const pageTranslations = {
+    ar: {
+      title: "كيفية التسجيل في الجامعات المغربية",
+      description: "دليلك للتعرف على شروط التسجيل الجامعي ومراحله والوثائق المطلوبة للالتحاق بالتعليم العالي في المغرب.",
+      meta: "دليل المواطن المغربي — مقال إرشادي للطلبة الجدد",
+      home: "العودة للرئيسية",
+      download: "↓ تحميل المقال بصيغة PDF",
+      footer: "دليل المواطن المغربي — دليل إرشادي مستقل وليس موقعاً حكومياً رسمياً."
+    },
+    fr: {
+      title: "Comment s'inscrire dans les universités marocaines ?",
+      description: "Guide sur les conditions d'inscription, les étapes et les documents nécessaires pour accéder à l'enseignement supérieur au Maroc.",
+      meta: "Guide du citoyen marocain — Article destiné aux nouveaux étudiants",
+      home: "Retour à l'accueil",
+      download: "↓ Télécharger l'article en PDF",
+      footer: "Guide du citoyen marocain — Guide indépendant et non officiel."
+    },
+    en: {
+      title: "How to enrol in Moroccan universities",
+      description: "A guide to university admission requirements, registration steps and the documents needed to enter higher education in Morocco.",
+      meta: "Moroccan Citizen Guide — Information for new students",
+      home: "Back to homepage",
+      download: "↓ Download article as PDF",
+      footer: "Moroccan Citizen Guide — An independent, non-official information guide."
+    }
+  };
+
+  function setLanguage(language) {
+    const lang = pageTranslations[language] ? language : "ar";
+    const t = pageTranslations[lang];
+
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+    languageSelect.value = lang;
+
+    document.getElementById("pageHeading").textContent = t.title;
+    document.getElementById("pageDescription").textContent = t.description;
+    document.getElementById("articleMeta").textContent = t.meta;
+    document.getElementById("homeLink").textContent = t.home;
+    document.getElementById("downloadButton").textContent = t.download;
+    document.getElementById("footerText").textContent = t.footer;
+
+    articles.forEach(article => {
+      article.classList.toggle("active", article.dataset.lang === lang);
+    });
+
+    try {
+      localStorage.setItem("citizenGuideLanguage", lang);
+    } catch (error) {}
+  }
+
+  languageSelect.addEventListener("change", function() {
+    setLanguage(this.value);
+  });
+
+  document.getElementById("downloadButton").addEventListener("click", function() {
+    window.print();
+  });
+
+  let savedLanguage = "ar";
+
+  try {
+    savedLanguage = localStorage.getItem("citizenGuideLanguage") || "ar";
+  } catch (error) {}
+
+  setLanguage(savedLanguage);
+</script>
+
+</body>
+</html>
