@@ -801,20 +801,71 @@
     .action-btn.secondary:hover { background: #fff3db; }
 
     .site-footer {
-      margin-top: 25px;
-      padding: 18px 10px 0;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      color: var(--muted);
-      font-size: 12px;
-    }
+  margin-top: 35px;
+  padding: 25px 20px 18px;
+  color: #f9eee8;
+  text-align: center;
+  background: linear-gradient(145deg, #650817, #45050f);
+  border: 1px solid #d8b66b;
+  border-radius: 20px 20px 14px 14px;
+  box-shadow: 0 7px 22px #65081718;
+}
 
-    .site-footer strong {
-      display: block;
-      margin-bottom: 4px;
-      color: var(--red-dark);
-      font-size: 14px;
-    }
+.footer-brand {
+  margin-bottom: 7px;
+  color: #ffe7a3;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.footer-description {
+  margin: 0;
+  color: #f3ded8;
+  font-size: 12px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin: 19px 0 17px;
+  padding: 15px 0;
+  border-top: 1px solid #d8b66b55;
+  border-bottom: 1px solid #d8b66b55;
+}
+
+.footer-links a {
+  color: #ffe7a3;
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color .2s, transform .2s;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.footer-bottom {
+  color: #d9c3bd;
+  font-size: 11px;
+}
+
+@media (max-width: 520px) {
+  .site-footer {
+    padding: 22px 13px 16px;
+    border-radius: 17px 17px 12px 12px;
+  }
+
+  .footer-links {
+    gap: 12px 17px;
+  }
+}
+      
+    
 
     [hidden] { display: none !important; }
 
@@ -956,8 +1007,26 @@
     </section>
 
     <footer class="site-footer">
-      <strong id="footerTitle">دليل المواطن المغربي</strong>
-      <span id="footerText">دليل إرشادي مستقل، وليس موقعاً حكومياً رسمياً.</span>
+
+  <div class="footer-brand" id="footerTitle">
+    دليل المواطن المغربي
+  </div>
+
+  <p class="footer-description" id="footerText">
+    دليل إرشادي مستقل، وليس موقعاً حكومياً رسمياً.
+  </p>
+
+  <nav class="footer-links" aria-label="روابط الموقع">
+    <a href="./about.html" id="footerAbout">من نحن</a>
+    <a href="./contact.html" id="footerContact">اتصل بنا</a>
+    <a href="./privacy.html" id="footerPrivacy">سياسة الخصوصية</a>
+  </nav>
+
+  <div class="footer-bottom">
+    © <span id="footerYear">2027</span>
+    <span id="footerCopyright">دليل المواطن المغربي - جميع الحقوق محفوظة</span>
+  </div>
+
     </footer>
   </main>
 
@@ -1146,6 +1215,10 @@ statForms: "نموذج إداري",
         shared: "تعذر فتح المشاركة. يمكنك نسخ رابط الموقع من شريط العنوان.",
         footerTitle: "دليل المواطن المغربي",
         footerText: "دليل إرشادي مستقل، وليس موقعاً حكومياً رسمياً.",
+        footerAbout: "من نحن",
+footerContact: "اتصل بنا",
+footerPrivacy: "سياسة الخصوصية",
+footerCopyright: "دليل المواطن المغربي - جميع الحقوق محفوظة",
         menuOpen: "فتح القائمة",
         menuClose: "إغلاق القائمة",
         menuSubtitle: "القائمة الرئيسية",
@@ -1196,6 +1269,10 @@ statForms: "Modèles administratifs",
         shared: "Le partage n'a pas pu s'ouvrir. Vous pouvez copier l'adresse depuis le navigateur.",
         footerTitle: "Guide du citoyen marocain",
         footerText: "Guide indépendant, non officiel et distinct des sites gouvernementaux.",
+        footerAbout: "À propos",
+footerContact: "Contactez-nous",
+footerPrivacy: "Politique de confidentialité",
+footerCopyright: "Guide du citoyen marocain - Tous droits réservés",
         menuOpen: "Ouvrir le menu",
         menuClose: "Fermer le menu",
         menuSubtitle: "Menu principal",
@@ -1246,6 +1323,10 @@ statForms: "Administrative forms",
         shared: "Sharing could not be opened. You can copy the website address from your browser.",
         footerTitle: "Moroccan Citizen Guide",
         footerText: "An independent informational guide, not an official government website.",
+        footerAbout: "About us",
+footerContact: "Contact us",
+footerPrivacy: "Privacy policy",
+footerCopyright: "Moroccan Citizen Guide - All rights reserved",
         menuOpen: "Open menu",
         menuClose: "Close menu",
         menuSubtitle: "Main menu",
@@ -1474,6 +1555,14 @@ document.querySelector('[data-i18n="statForms"]').textContent = t.statForms;
       $("installText").textContent = t.install;
       $("footerTitle").textContent = t.footerTitle;
       $("footerText").textContent = t.footerText;
+      $("footerAbout").textContent = t.footerAbout;
+$("footerContact").textContent = t.footerContact;
+$("footerPrivacy").textContent = t.footerPrivacy;
+$("footerCopyright").textContent = t.footerCopyright;
+$("footerYear").textContent = new Date().getFullYear();
+
+
+      
 
       /* تحديث نصوص القائمة حسب اللغة المختارة */
       $("citizenMenuOpen").setAttribute("aria-label", t.menuOpen);
