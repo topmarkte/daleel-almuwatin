@@ -1346,6 +1346,16 @@ statForms: "نموذج إداري",
         numberNotice: "تنبيه: يُرجى التأكد من الأرقام وشروط الاتصال عبر الجهات الرسمية قبل الاعتماد عليها، فقد تختلف الخدمات حسب المنطقة.",
         portalsHeading: "مواقع رقمية مفيدة",
         portalsDescription: "روابط مباشرة لبعض الخدمات والمنصات الإلكترونية.",
+        guideHeading: "كيف تستعمل الدليل؟",
+guideDescription: "اتبع هذه الخطوات البسيطة للوصول إلى المعلومات والخدمات التي تحتاجها.",
+guideTitle1: "اختر القسم المناسب",
+guideText1: "تصفح أقسام الدليل واختر المجال الذي تبحث فيه.",
+guideTitle2: "حدد الخدمة المطلوبة",
+guideText2: "اختر الوثيقة أو النموذج أو الخدمة التي تحتاج إليها.",
+guideTitle3: "اطّلع على المعلومات",
+guideText3: "اقرأ الشروحات والتفاصيل لمعرفة كيفية الاستفادة من الخدمة.",
+guideTitle4: "حمّل الملف واستفد منه",
+guideText4: "افتح الملف أو حمّله واحتفظ به عند الحاجة.",
         details: "عرض التفاصيل",
         hideDetails: "إخفاء التفاصيل",
         numberLabel: "رقم الاتصال",
@@ -1400,6 +1410,16 @@ statForms: "Modèles administratifs",
         numberNotice: "Attention : vérifiez les numéros et les conditions d'appel auprès des sources officielles avant de les utiliser. Les services peuvent varier selon la région.",
         portalsHeading: "Sites numériques utiles",
         portalsDescription: "Liens directs vers des services et plateformes en ligne.",
+        guideHeading: "Comment utiliser le guide ?",
+guideDescription: "Suivez ces étapes simples pour accéder aux informations et aux services dont vous avez besoin.",
+guideTitle1: "Choisissez la rubrique appropriée",
+guideText1: "Parcourez les rubriques du guide et choisissez le domaine recherché.",
+guideTitle2: "Sélectionnez le service souhaité",
+guideText2: "Choisissez le document, le formulaire ou le service dont vous avez besoin.",
+guideTitle3: "Consultez les informations",
+guideText3: "Lisez les explications et les détails pour savoir comment bénéficier du service.",
+guideTitle4: "Téléchargez le fichier",
+guideText4: "Ouvrez ou téléchargez le fichier et conservez-le si nécessaire.",
         details: "Voir les détails",
         hideDetails: "Masquer les détails",
         numberLabel: "Numéro d'appel",
@@ -1454,6 +1474,16 @@ statForms: "Administrative forms",
         numberNotice: "Notice: Verify numbers and calling conditions with official sources before relying on them. Services may vary by region.",
         portalsHeading: "Useful digital services",
         portalsDescription: "Direct links to selected online services and platforms.",
+        guideHeading: "How to use the guide?",
+guideDescription: "Follow these simple steps to access the information and services you need.",
+guideTitle1: "Choose the right section",
+guideText1: "Browse the guide sections and select the topic you are looking for.",
+guideTitle2: "Select the required service",
+guideText2: "Choose the document, form, or service you need.",
+guideTitle3: "Read the information",
+guideText3: "Read the explanations and details to learn how to use the service.",
+guideTitle4: "Download the file",
+guideText4: "Open or download the file and keep it for future reference.",
         details: "View details",
         hideDetails: "Hide details",
         numberLabel: "Call number",
@@ -1691,6 +1721,13 @@ document.querySelector('[data-i18n="statForms"]').textContent = t.statForms;
       $("numberNotice").textContent = t.numberNotice;
       $("portalsHeading").textContent = t.portalsHeading;
       $("portalsDescription").textContent = t.portalsDescription;
+      $("guideHeading").textContent = t.guideHeading;
+$("guideDescription").textContent = t.guideDescription;
+
+for (let i = 1; i <= 4; i++) {
+  $("guideTitle" + i).textContent = t["guideTitle" + i];
+  $("guideText" + i).textContent = t["guideText" + i];
+}
       renderFaq();
       $("shareText").textContent = t.share;
       $("installText").textContent = t.install;
