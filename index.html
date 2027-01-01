@@ -1237,6 +1237,27 @@
           </svg>
         </span>
             </a>
+     
+      <a class="citizen-menu-link" href="./inscription-universites.html">
+        <span class="citizen-menu-link-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m2 10 10-5 10 5-10 5-10-5Z"/>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            <path d="M22 10v6"/>
+          </svg>
+        </span>
+        <span class="citizen-menu-link-text" id="menuGuidanceText">إرشادات</span>
+        <span class="citizen-menu-link-arrow" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m9 18 6-6-6-6"/>
+          </svg>
+        </span>
+      </a>
+
       <a class="citizen-menu-link" href="./about.html">
         <span class="citizen-menu-link-icon" aria-hidden="true">
         <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21"
@@ -1376,6 +1397,7 @@ footerCopyright: "دليل المواطن المغربي - جميع الحقوق
         menuSection: "صفحات الموقع",
         menuAbout: "من نحن",
         menuDocuments: "الوثائق الإدارية",
+        menuGuidance: "إرشادات",
         menuContact: "اتصل بنا",
         menuPrivacy: "سياسة الخصوصية",
         menuFooter: "دليل المواطن المغربي — دليل إرشادي مستقل",
@@ -1440,6 +1462,7 @@ footerCopyright: "Guide du citoyen marocain - Tous droits réservés",
         menuSection: "Pages du site",
         menuAbout: "À propos",
         menuDocuments: "Documents administratifs",
+        menuGuidance: "Guides pratiques",
         menuContact: "Contactez-nous",
         menuPrivacy: "Politique de confidentialité",
         menuFooter: "Guide du citoyen marocain — Guide indépendant",
@@ -1504,6 +1527,7 @@ footerCopyright: "Moroccan Citizen Guide - All rights reserved",
         menuSection: "Site pages",
         menuAbout: "About us",
         menuDocuments: "Administrative documents",
+        menuGuidance: "Guides",
         menuContact: "Contact us",
         menuPrivacy: "Privacy policy",
         menuFooter: "Moroccan Citizen Guide — Independent guide",
@@ -1751,6 +1775,7 @@ $("footerYear").textContent = new Date().getFullYear();
       $("menuSectionLabel").textContent = t.menuSection;
       $("menuAboutText").textContent = t.menuAbout;
       $("menuDocumentsText").textContent = t.menuDocuments;
+      $("menuGuidanceText").textContent = t.menuGuidance;
       $("menuContactText").textContent = t.menuContact;
       $("menuPrivacyText").textContent = t.menuPrivacy;
       $("menuFooter").textContent = t.menuFooter;
