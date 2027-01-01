@@ -749,6 +749,7 @@
 
   const pageTranslations = {
     ar: {
+      brand: "دليل المواطن المغربي",
       title: "كيفية التسجيل في الجامعات المغربية",
       description: "دليلك للتعرف على شروط التسجيل الجامعي ومراحله والوثائق المطلوبة للالتحاق بالتعليم العالي في المغرب.",
       meta: "دليل المواطن المغربي — مقال إرشادي للطلبة الجدد",
@@ -757,6 +758,7 @@
       footer: "دليل المواطن المغربي — دليل إرشادي مستقل وليس موقعاً حكومياً رسمياً."
     },
     fr: {
+      brand: "Guide du citoyen marocain",
       title: "Comment s'inscrire dans les universités marocaines ?",
       description: "Guide sur les conditions d'inscription, les étapes et les documents nécessaires pour accéder à l'enseignement supérieur au Maroc.",
       meta: "Guide du citoyen marocain — Article destiné aux nouveaux étudiants",
@@ -765,6 +767,7 @@
       footer: "Guide du citoyen marocain — Guide indépendant et non officiel."
     },
     en: {
+      brand: "Moroccan Citizen Guide",
       title: "How to enrol in Moroccan universities",
       description: "A guide to university admission requirements, registration steps and the documents needed to enter higher education in Morocco.",
       meta: "Moroccan Citizen Guide — Information for new students",
@@ -782,7 +785,7 @@
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
 
     languageSelect.value = lang;
-
+    document.getElementById("brand").textContent = t.brand;
     document.getElementById("pageHeading").textContent = t.title;
     document.getElementById("pageDescription").textContent = t.description;
     document.getElementById("articleMeta").textContent = t.meta;
